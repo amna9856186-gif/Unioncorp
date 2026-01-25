@@ -349,8 +349,7 @@ body {
 body {
 
   background-color: #fff;
-}
-/* Section Heading */
+} 
 .case-studies {
   width: 90%;
   max-width: 1300px;
@@ -422,7 +421,7 @@ body {
   font-weight: 500;
   text-align: center;
 }
-/* Hover Effect */
+
 .image-box:hover img {
   transform: scale(1.1);
 }
@@ -450,7 +449,7 @@ body {
   text-align: center;
   min-height: 80vh;
 }
-/* --- Stats Center --- */
+
 .stats-content {
   flex: 1;
   color: white;
@@ -476,7 +475,7 @@ body {
   text-align: center;
   font-weight: 700;
 }
-/* --- Stats Grid --- */
+
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -496,10 +495,6 @@ body {
   letter-spacing: 1px;
   opacity: 0.9;
 }
-
-
- 
-
 
 .team-section {
   text-align: center;
@@ -632,7 +627,7 @@ body {
   height: 40px;
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: center; 
 }
 
 .testimonial-card.active .quote-icon {
@@ -715,7 +710,7 @@ body {
 
 .blog-card img {
   width: 100%;
-  height: 200px;
+  height: 250px;
   object-fit: cover;
 }
 
@@ -938,16 +933,16 @@ body {
   .nav-links {
     flex-direction: column;
     align-items: center;
-    display: none;
+    display: none; 
   }
-  .nav-links.active {
+  .nav-links.active { 
     display: flex;
   }
   .hero-content h1 {
     font-size: 32px;
   }
-  .hero-content p {
-    font-size: 14px;
+  .hero-content p { 
+    font-size: 14px; 
   }
   .social-icons{
     display: none;
